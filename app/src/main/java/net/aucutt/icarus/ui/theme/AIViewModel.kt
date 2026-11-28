@@ -3,13 +3,11 @@ package net.aucutt.icarus.ui.theme
 import android.app.Application
 import android.util.Log
 import androidx.lifecycle.AndroidViewModel
-import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import net.aucutt.icarus.ChatGPTRepository
 import net.aucutt.icarus.IcarusApplication
 
 
@@ -30,6 +28,8 @@ class AIViewModel(
     val uiState: StateFlow<UiState> = _uiState.asStateFlow()
 
     private val chatRepository = icarusApplication.chatRepository
+
+    private val speaker = icarusApplication.speaker
     fun sendPrompt(prompt: String) {
         if (prompt.isBlank()) return
 
@@ -40,6 +40,7 @@ class AIViewModel(
             }.onSuccess { response ->
                 _uiState.value = UiState.Success(response)
                 Log.d("AIViewModel", "Success: $response" )
+                speaker.speak( response)
             }.onFailure { error ->
                 _uiState.value = UiState.Error(error.localizedMessage ?: "Unknown error")
                 Log.e("AIViewModel", "Error: ${error.localizedMessage ?: "Unknown error"}")
