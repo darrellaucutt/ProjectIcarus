@@ -1,0 +1,108 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Dark Obsidian Circle Base -->
+    <path
+        android:pathData="M54,54m-48,0a48,48 0 1,0 96,0a48,48 0 1,0 -96,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="6"
+                android:endX="54"
+                android:endY="102"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF0D1B2A"/>
+                <item android:offset="1.0" android:color="#FF1B263B"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Solar Sun Aura Glow -->
+    <path
+        android:pathData="M54,42m-28,0a28,28 0 1,0 56,0a28,28 0 1,0 -56,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="14"
+                android:endX="54"
+                android:endY="70"
+                android:type="radial"
+                android:gradientRadius="28">
+                <item android:offset="0.0" android:color="#66FFB703"/>
+                <item android:offset="1.0" android:color="#00FFB703"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left Wing - Outer Feather Arc (Gold) -->
+    <path
+        android:pathData="M54,46 C40,24 20,22 8,32 C16,46 30,52 44,56 C30,60 18,68 12,80 C24,78 38,70 50,62 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="8"
+                android:startY="22"
+                android:endX="54"
+                android:endY="80"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFD166"/>
+                <item android:offset="0.5" android:color="#FFFFB703"/>
+                <item android:offset="1.0" android:color="#FFFB8500"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right Wing - Outer Feather Arc (Gold) -->
+    <path
+        android:pathData="M54,46 C68,24 88,22 100,32 C92,46 78,52 64,56 C78,60 90,68 96,80 C84,78 70,70 58,62 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="100"
+                android:startY="22"
+                android:endX="54"
+                android:endY="80"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFFD166"/>
+                <item android:offset="0.5" android:color="#FFFFB703"/>
+                <item android:offset="1.0" android:color="#FFFB8500"/>
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Left Inner Wing Detail Layer -->
+    <path
+        android:pathData="M54,46 C42,32 28,30 18,38 C24,48 36,52 46,54 C36,58 28,64 24,72 C34,70 44,64 52,58 Z"
+        android:fillColor="#FFF77F00"
+        android:fillAlpha="0.7"/>
+
+    <!-- Right Inner Wing Detail Layer -->
+    <path
+        android:pathData="M54,46 C66,32 80,30 90,38 C84,48 72,52 62,54 C72,58 80,64 84,72 C74,70 64,64 56,58 Z"
+        android:fillColor="#FFF77F00"
+        android:fillAlpha="0.7"/>
+
+    <!-- Central Medical Cross Shield Core (White & Cyan) -->
+    <path
+        android:pathData="M54,34 L66,38 L66,66 L54,74 L42,66 L42,38 Z"
+        android:fillColor="#FFFFFFFF"/>
+
+    <!-- Medical Cross (Red/Cyan Accent) -->
+    <path
+        android:pathData="M50,44 L58,44 L58,50 L64,50 L64,58 L58,58 L58,64 L50,64 L50,58 L44,58 L44,50 L50,50 Z"
+        android:fillColor="#FF023047"/>
+
+    <!-- Stethoscope Arch around shield -->
+    <path
+        android:strokeColor="#FF8ECAE6"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M38,44 C32,54 34,72 54,82 C74,72 76,54 70,44"/>
+
+    <path
+        android:fillColor="#FF8ECAE6"
+        android:pathData="M54,82m-3.5,0a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0"/>
+
+</vector>
