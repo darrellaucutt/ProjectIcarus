@@ -42,7 +42,7 @@ class ChatGPTRepository(private val context: Context? = null) {
         key
     }
 
-    private val modelId: String by lazy {
+     val modelId: String by lazy {
         properties.getProperty("MODEL_ID")?.trim() ?: "gpt-4o-mini"
     }
 

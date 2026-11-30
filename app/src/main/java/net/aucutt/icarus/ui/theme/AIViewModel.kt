@@ -47,4 +47,8 @@ class AIViewModel(
             }
         }
     }
+
+    fun getModel() : String {
+        return chatRepository.modelId
+    }
 }

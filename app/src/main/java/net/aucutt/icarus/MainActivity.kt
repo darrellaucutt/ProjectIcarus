@@ -81,7 +81,7 @@ fun Dialog(
         TextField(
             value = prompt,
             onValueChange = { prompt = it },
-            label = { Text("Ask ChatGPT") },
+            label = { Text("Ask ChatGPT : ${viewModel.getModel()}" ) },
             modifier = Modifier.fillMaxWidth(),
             trailingIcon = {
                 // Mic button inside TextField
