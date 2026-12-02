@@ -31,7 +31,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
-import net.aucutt.icarus.ui.theme.AIViewModel
+import net.aucutt.icarus.data.AIViewModel
 import net.aucutt.icarus.ui.theme.IcarusTheme
 import net.aucutt.icarus.ui.theme.UiState
 import java.util.Locale
@@ -57,7 +57,7 @@ fun Dialog(
     modifier: Modifier = Modifier,
     viewModel: AIViewModel = viewModel(),
 
-) {
+    ) {
     var prompt by remember { mutableStateOf("") }
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
